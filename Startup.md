@@ -15,7 +15,7 @@ Link: https://balta.io/carreiras/desenvolvedor-frontend-angular
 - Baixar e instalar terminal ([Hyper](https://hyper.is/), [Windows PowerShell](https://learn.microsoft.com/pt-br/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3) e etc);
 - Baixar e instalar [Mockoon](https://mockoon.com/);
 - Baixar e instalar [Postman](https://www.postman.com/) (também disponível em [extensão](https://marketplace.visualstudio.com/items?itemName=Postman.postman-for-vscode) para o [Visual Studio Code](https://code.visualstudio.com/));
-- Instala [Ionic]()
+- Instalar [Ionic](https://ionicframework.com/).
 
 ## Criando o Projeto
 
